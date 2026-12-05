@@ -1,1 +1,811 @@
-[]
+[
+    {
+        "date": "14",
+        "name": "common.bpc",
+        "path": "files/",
+        "size": 4928315
+    },
+    {
+        "date": "14",
+        "name": "gui.bpc",
+        "path": "files/",
+        "size": 21847074
+    },
+    {
+        "date": "14",
+        "name": "streams.bpc",
+        "path": "files/audio/audiostream/",
+        "size": 34952940
+    },
+    {
+        "date": "14",
+        "name": "GENERIC.bpc",
+        "path": "files/audio/samples/",
+        "size": 5532228
+    },
+    {
+        "date": "14",
+        "name": "STEPS.bpc",
+        "path": "files/audio/samples/",
+        "size": 138118
+    },
+    {
+        "date": "14",
+        "name": "VEHICLE.bpc",
+        "path": "files/audio/samples/",
+        "size": 58921496
+    },
+    {
+        "date": "14",
+        "name": "br_accessories_01.bpc",
+        "path": "files/mesh/",
+        "size": 11616196
+    },
+    {
+        "date": "14",
+        "name": "br_anim.bpc",
+        "path": "files/mesh/",
+        "size": 3617207
+    },
+    {
+        "date": "14",
+        "name": "br_bp_events.bpc",
+        "path": "files/mesh/",
+        "size": 18194181
+    },
+    {
+        "date": "14",
+        "name": "br_cars_01.bpc",
+        "path": "files/mesh/",
+        "size": 199149374
+    },
+    {
+        "date": "14",
+        "name": "br_collision.bpc",
+        "path": "files/mesh/",
+        "size": 40759684
+    },
+    {
+        "date": "14",
+        "name": "br_common.bpc",
+        "path": "files/mesh/",
+        "size": 34973
+    },
+    {
+        "date": "14",
+        "name": "br_hotfix.bpc",
+        "path": "files/mesh/",
+        "size": 105213965
+    },
+    {
+        "date": "14",
+        "name": "br_legacy_smp.bpc",
+        "path": "files/mesh/",
+        "size": 17131767
+    },
+    {
+        "date": "14",
+        "name": "br_map_00.bpc",
+        "path": "files/mesh/",
+        "size": 149815389
+    },
+    {
+        "date": "14",
+        "name": "br_map_01.bpc",
+        "path": "files/mesh/",
+        "size": 175200062
+    },
+    {
+        "date": "14",
+        "name": "br_map_02.bpc",
+        "path": "files/mesh/",
+        "size": 258949213
+    },
+    {
+        "date": "14",
+        "name": "br_map_winter.bpc",
+        "path": "files/mesh/",
+        "size": 53601137
+    },
+    {
+        "date": "14",
+        "name": "br_racetrack.bpc",
+        "path": "files/mesh/",
+        "size": 24299498
+    },
+    {
+        "date": "14",
+        "name": "br_skins_01.bpc",
+        "path": "files/mesh/",
+        "size": 118771821
+    },
+    {
+        "date": "14",
+        "name": "Event_NY26_Old.bpc",
+        "path": "files/mesh/",
+        "size": 14814229
+    },
+    {
+        "date": "14",
+        "name": "img_10488.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 81807
+    },
+    {
+        "date": "14",
+        "name": "img_10492.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 76636
+    },
+    {
+        "date": "14",
+        "name": "img_10493.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 148583
+    },
+    {
+        "date": "14",
+        "name": "img_10494.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 103731
+    },
+    {
+        "date": "14",
+        "name": "img_10916.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 107059
+    },
+    {
+        "date": "14",
+        "name": "img_11292.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 115053
+    },
+    {
+        "date": "14",
+        "name": "img_11304.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 90211
+    },
+    {
+        "date": "14",
+        "name": "img_11328.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 149063
+    },
+    {
+        "date": "14",
+        "name": "img_14265.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 104557
+    },
+    {
+        "date": "14",
+        "name": "img_14266.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 130730
+    },
+    {
+        "date": "14",
+        "name": "img_14630.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 133543
+    },
+    {
+        "date": "14",
+        "name": "img_14641.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 128430
+    },
+    {
+        "date": "14",
+        "name": "img_14642.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 130258
+    },
+    {
+        "date": "14",
+        "name": "img_14643.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 112134
+    },
+    {
+        "date": "14",
+        "name": "img_14644.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 80116
+    },
+    {
+        "date": "14",
+        "name": "img_14645.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 145583
+    },
+    {
+        "date": "14",
+        "name": "img_14646.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 136423
+    },
+    {
+        "date": "14",
+        "name": "img_14647.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 150040
+    },
+    {
+        "date": "14",
+        "name": "img_14648.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 153415
+    },
+    {
+        "date": "14",
+        "name": "img_14790.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 127494
+    },
+    {
+        "date": "14",
+        "name": "img_14791.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 134520
+    },
+    {
+        "date": "14",
+        "name": "img_15055.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 162468
+    },
+    {
+        "date": "14",
+        "name": "img_15056.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 80066
+    },
+    {
+        "date": "14",
+        "name": "img_15057.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 108589
+    },
+    {
+        "date": "14",
+        "name": "img_15058.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 97621
+    },
+    {
+        "date": "14",
+        "name": "img_15626.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 127882
+    },
+    {
+        "date": "14",
+        "name": "img_15627.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 116499
+    },
+    {
+        "date": "14",
+        "name": "img_15628.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 151241
+    },
+    {
+        "date": "14",
+        "name": "img_15629.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 85534
+    },
+    {
+        "date": "14",
+        "name": "img_15630.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 141411
+    },
+    {
+        "date": "14",
+        "name": "img_15631.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 69807
+    },
+    {
+        "date": "14",
+        "name": "img_15632.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 101074
+    },
+    {
+        "date": "14",
+        "name": "img_15633.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 101431
+    },
+    {
+        "date": "14",
+        "name": "img_15634.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 131910
+    },
+    {
+        "date": "14",
+        "name": "img_15635.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 80875
+    },
+    {
+        "date": "14",
+        "name": "img_15636.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 112473
+    },
+    {
+        "date": "14",
+        "name": "img_15638.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 118971
+    },
+    {
+        "date": "14",
+        "name": "img_16026.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 179200
+    },
+    {
+        "date": "14",
+        "name": "img_16027.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 136698
+    },
+    {
+        "date": "14",
+        "name": "img_16028.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 226982
+    },
+    {
+        "date": "14",
+        "name": "img_16029.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 136416
+    },
+    {
+        "date": "14",
+        "name": "img_16030.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 100684
+    },
+    {
+        "date": "14",
+        "name": "img_16031.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 143150
+    },
+    {
+        "date": "14",
+        "name": "img_16032.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 78479
+    },
+    {
+        "date": "14",
+        "name": "img_16033.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 70105
+    },
+    {
+        "date": "14",
+        "name": "img_16034.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 87250
+    },
+    {
+        "date": "14",
+        "name": "img_16035.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 185049
+    },
+    {
+        "date": "14",
+        "name": "img_1651.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 169258
+    },
+    {
+        "date": "14",
+        "name": "img_1652.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 120260
+    },
+    {
+        "date": "14",
+        "name": "img_1653.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 188413
+    },
+    {
+        "date": "14",
+        "name": "img_16699.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 136992
+    },
+    {
+        "date": "14",
+        "name": "img_17509.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 109170
+    },
+    {
+        "date": "14",
+        "name": "img_17510.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 163137
+    },
+    {
+        "date": "14",
+        "name": "img_1975.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 65991
+    },
+    {
+        "date": "14",
+        "name": "img_1978.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 214816
+    },
+    {
+        "date": "14",
+        "name": "img_1979.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 120062
+    },
+    {
+        "date": "14",
+        "name": "img_1980.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 295332
+    },
+    {
+        "date": "14",
+        "name": "img_1981.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 150329
+    },
+    {
+        "date": "14",
+        "name": "img_1982.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 98484
+    },
+    {
+        "date": "14",
+        "name": "img_1983.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 266879
+    },
+    {
+        "date": "14",
+        "name": "img_1984.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 181744
+    },
+    {
+        "date": "14",
+        "name": "img_1985.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 424933
+    },
+    {
+        "date": "14",
+        "name": "img_1986.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 81308
+    },
+    {
+        "date": "14",
+        "name": "img_1987.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 102941
+    },
+    {
+        "date": "14",
+        "name": "img_1988.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 257825
+    },
+    {
+        "date": "14",
+        "name": "img_1989.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 187323
+    },
+    {
+        "date": "14",
+        "name": "img_1990.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 223242
+    },
+    {
+        "date": "14",
+        "name": "img_1991.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 144533
+    },
+    {
+        "date": "14",
+        "name": "img_1992.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 171144
+    },
+    {
+        "date": "14",
+        "name": "img_1993.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 116708
+    },
+    {
+        "date": "14",
+        "name": "img_1994.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 246846
+    },
+    {
+        "date": "14",
+        "name": "img_1995.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 145416
+    },
+    {
+        "date": "14",
+        "name": "img_1996.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 101606
+    },
+    {
+        "date": "14",
+        "name": "img_1997.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 143058
+    },
+    {
+        "date": "14",
+        "name": "img_1998.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 59309
+    },
+    {
+        "date": "14",
+        "name": "img_1999.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 250890
+    },
+    {
+        "date": "14",
+        "name": "img_2000.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 309493
+    },
+    {
+        "date": "14",
+        "name": "img_2001.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 71469
+    },
+    {
+        "date": "14",
+        "name": "img_2002.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 223397
+    },
+    {
+        "date": "14",
+        "name": "img_2003.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 99969
+    },
+    {
+        "date": "14",
+        "name": "img_2004.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 201987
+    },
+    {
+        "date": "14",
+        "name": "img_2005.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 56202
+    },
+    {
+        "date": "14",
+        "name": "img_2006.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 206940
+    },
+    {
+        "date": "14",
+        "name": "img_2007.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 263534
+    },
+    {
+        "date": "14",
+        "name": "img_2008.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 142224
+    },
+    {
+        "date": "14",
+        "name": "img_2655.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 142108
+    },
+    {
+        "date": "14",
+        "name": "img_2656.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 127432
+    },
+    {
+        "date": "14",
+        "name": "img_2657.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 36999
+    },
+    {
+        "date": "14",
+        "name": "img_31949.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 83042
+    },
+    {
+        "date": "14",
+        "name": "img_4372.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 156357
+    },
+    {
+        "date": "14",
+        "name": "img_4542.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 65425
+    },
+    {
+        "date": "14",
+        "name": "img_4543.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 41084
+    },
+    {
+        "date": "14",
+        "name": "img_4544.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 140238
+    },
+    {
+        "date": "14",
+        "name": "img_4545.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 57747
+    },
+    {
+        "date": "14",
+        "name": "img_4546.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 204151
+    },
+    {
+        "date": "14",
+        "name": "img_4547.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 169600
+    },
+    {
+        "date": "14",
+        "name": "img_4548.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 92821
+    },
+    {
+        "date": "14",
+        "name": "img_4549.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 152646
+    },
+    {
+        "date": "14",
+        "name": "img_4550.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 97474
+    },
+    {
+        "date": "14",
+        "name": "img_4699.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 84236
+    },
+    {
+        "date": "14",
+        "name": "img_4700.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 169143
+    },
+    {
+        "date": "14",
+        "name": "img_4701.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 109700
+    },
+    {
+        "date": "14",
+        "name": "img_4702.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 128720
+    },
+    {
+        "date": "14",
+        "name": "img_4859.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 111764
+    },
+    {
+        "date": "14",
+        "name": "img_4860.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 126191
+    },
+    {
+        "date": "14",
+        "name": "img_4861.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 87937
+    },
+    {
+        "date": "14",
+        "name": "img_4862.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 108436
+    },
+    {
+        "date": "14",
+        "name": "img_4863.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 118374
+    },
+    {
+        "date": "14",
+        "name": "img_4864.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 97391
+    },
+    {
+        "date": "14",
+        "name": "img_676.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 55923
+    },
+    {
+        "date": "14",
+        "name": "img_677.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 134096
+    },
+    {
+        "date": "14",
+        "name": "img_7712.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 187020
+    },
+    {
+        "date": "14",
+        "name": "img_7727.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 127287
+    },
+    {
+        "date": "14",
+        "name": "img_7729.zip",
+        "path": "files/resources/images/accessories/",
+        "size": 154571
+  
